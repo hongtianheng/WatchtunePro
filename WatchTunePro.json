@@ -1,6 +1,6 @@
 {
-  "version": "v1.3",
-  "versionCode": 4,
-  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v1.3.zip",
-  "changelog": "v1.3 模块作者显示更新为 Deepseek V4.1 Fresh & 小涵不是小涵；功能与 v1.2 相同。"
+  "version": "v1.4",
+  "versionCode": 5,
+  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v1.4.zip",
+  "changelog": "v1.4 开机加速：启动阶段临时拉高性能缩短第三屏与桌面出现时间（高温自动跳过），桌面一次性 AOT 预编译，动画缩放归零；可选 no_bootanim 跳过开机动画。"
 }
