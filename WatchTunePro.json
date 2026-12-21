@@ -1,6 +1,6 @@
 {
-  "version": "v1.1",
-  "versionCode": 2,
-  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v1.1.zip",
-  "changelog": "v1.1 修复开机清缓存导致的开机卡顿；清理保护桌面/输入法；max_cached_processes 16；fstrim 只在息屏执行。"
+  "version": "v1.2",
+  "versionCode": 3,
+  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v1.2.zip",
+  "changelog": "v1.2 新增高内存应用守护：单个用户应用 PSS 达 120MB 连续2次即自动降占用——前台仅发 RUNNING_CRITICAL 请其释放缓存(不杀不冻)；后台先 trim COMPLETE + am kill，仍高再 force-stop(冷却120s)。系统应用/桌面/输入法不碰。"
 }
