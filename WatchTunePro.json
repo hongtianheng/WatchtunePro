@@ -1,0 +1,6 @@
+{
+  "version": "v1.1",
+  "versionCode": 2,
+  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v1.1.zip",
+  "changelog": "v1.1 修复开机清缓存导致的开机卡顿；清理保护桌面/输入法；max_cached_processes 16；fstrim 只在息屏执行。"
+}
