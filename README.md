@@ -20,6 +20,10 @@
 
 完整使用说明（功能、阈值、防砖机制、应急恢复）见交付目录中的《全能优化模块-使用说明.md》。
 
+## v1.2 新增：高内存应用守护
+
+检测到用户安装的应用 PSS ≥ 120MB 且连续 2 次确认时自动逐级降占用：前台只发 `RUNNING_CRITICAL` 请其释放缓存(不杀不冻)；后台先 `trim COMPLETE` + `am kill`，冷却 120 秒后仍高再 `force-stop`。系统应用、桌面启动器、输入法永不处理。
+
 ## 注意
 
 - 只写运行时 sysfs / procfs / settings，不碰 boot / system / vendor，重启即恢复；
