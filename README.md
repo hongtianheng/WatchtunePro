@@ -5,7 +5,7 @@
 
 ## 安装
 
-1. 下载 [`WatchTunePro-v1.2.zip`](WatchTunePro-v1.2.zip)
+1. 下载 [`WatchTunePro-v1.3.zip`](WatchTunePro-v1.3.zip)
 2. 传到手表 → Magisk → 模块 → 从本地安装 → 重启
 3. 确保旧的分体省电/性能模块已移除（已停更下架，不要同时启用）
 
@@ -14,7 +14,7 @@
 模块内置 Magisk 更新通道（`updateJson` 指向本仓库）。Magisk → 模块页出现「更新」按钮时直接点击即可。
 
 - 更新清单：`WatchTunePro.json`（jsDelivr CDN）
-- 手动下载：本仓库 `WatchTunePro-v1.2.zip`，或打开 `index.html`
+- 手动下载：本仓库 `WatchTunePro-v1.3.zip`，或打开 `index.html`
 
 ## 说明文档
 

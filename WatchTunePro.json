@@ -1,6 +1,6 @@
 {
-  "version": "v1.2",
-  "versionCode": 3,
-  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v1.2.zip",
-  "changelog": "v1.2 新增高内存应用守护：单个用户应用 PSS 达 120MB 连续2次即自动降占用——前台仅发 RUNNING_CRITICAL 请其释放缓存(不杀不冻)；后台先 trim COMPLETE + am kill，仍高再 force-stop(冷却120s)。系统应用/桌面/输入法不碰。"
+  "version": "v1.3",
+  "versionCode": 4,
+  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v1.3.zip",
+  "changelog": "v1.3 模块作者显示更新为 Deepseek V4.1 Fresh & 小涵不是小涵；功能与 v1.2 相同。"
 }
