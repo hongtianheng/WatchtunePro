@@ -1,6 +1,6 @@
 {
-  "version": "v1.5",
-  "versionCode": 6,
-  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v1.5.zip",
-  "changelog": "v1.5 流畅性修复：修复核心上线慢会导致亮屏仍停在省电档的问题；取消开机后台桌面编译；zram 60%→50%、swappiness 80→60、回收不再清页缓存；高内存守护阈值 120→150MB、冷却 180 秒、前台应用不再发 trim；守护检查 20→30 秒并加快速路径。"
+  "version": "v1.6",
+  "versionCode": 7,
+  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v1.6.zip",
+  "changelog": "v1.6 作者显示改为「小涵不是小涵」；功能与 v1.5 相同（流畅性修复版）。"
 }
