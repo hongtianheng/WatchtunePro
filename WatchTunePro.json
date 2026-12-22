@@ -1,6 +1,6 @@
 {
-  "version": "v1.8",
-  "versionCode": 9,
-  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v1.8.zip",
-  "changelog": "v1.8 虚拟导航栏：长按 ≡ 可临时隐藏（打游戏不误触），下次息屏亮屏后自动恢复（30 分钟兜底）。"
+  "version": "v1.9",
+  "versionCode": 10,
+  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v1.9.zip",
+  "changelog": "v1.9 新增「调度调整」应用（自动安装）：勾选允许后台常驻的应用，模块的息屏清理与高内存守护都会跳过它们，避免灵动岛/表盘动画等常驻应用被杀导致动画生硬。"
 }
