@@ -1,6 +1,6 @@
 {
-  "version": "v1.9",
-  "versionCode": 10,
-  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v1.9.zip",
-  "changelog": "v1.9 新增「调度调整」应用（自动安装）：勾选允许后台常驻的应用，模块的息屏清理与高内存守护都会跳过它们，避免灵动岛/表盘动画等常驻应用被杀导致动画生硬。"
+  "version": "v2.0",
+  "versionCode": 11,
+  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v2.0.zip",
+  "changelog": "v2.0 虚拟导航栏改为底部居中：收起小圆点位于屏幕正下方中央，点开后三个按钮竖向向上展开（避开圆屏弧边裁切），位置按屏幕短边自动上抬约12%避开上滑返回手势；长按隐藏等交互不变。APK 与原版同签名，OTA 覆盖安装不会失败。"
 }
