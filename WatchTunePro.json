@@ -1,6 +1,6 @@
 {
-  "version": "v1.7",
-  "versionCode": 8,
-  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v1.7.zip",
-  "changelog": "v1.7 新增虚拟导航栏：内置无障碍悬浮按键，屏幕左侧 ≡ 点开为 返回/主页/最近任务 三个圆钮（自动安装并启用；touch /data/adb/watch_tune_pro/nav_off 可停用）。"
+  "version": "v1.8",
+  "versionCode": 9,
+  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v1.8.zip",
+  "changelog": "v1.8 虚拟导航栏：长按 ≡ 可临时隐藏（打游戏不误触），下次息屏亮屏后自动恢复（30 分钟兜底）。"
 }
