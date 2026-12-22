@@ -1,6 +1,6 @@
 {
-  "version": "v2.0",
-  "versionCode": 11,
-  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v2.0.zip",
-  "changelog": "v2.0 虚拟导航栏改为底部居中：收起小圆点位于屏幕正下方中央，点开后三个按钮竖向向上展开（避开圆屏弧边裁切），位置按屏幕短边自动上抬约12%避开上滑返回手势；长按隐藏等交互不变。APK 与原版同签名，OTA 覆盖安装不会失败。"
+  "version": "v2.1",
+  "versionCode": 12,
+  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v2.1.zip",
+  "changelog": "v2.1 方形屏320x360适配：虚拟导航栏改为横排贴底(返回/主页/最近一行,按钮收紧30dp,不再挡屏)；调度调整App字号/行距收紧、长包名省略不溢出、可滚动；导航栏说明页同步适配。修复旧APK不重装问题(versionCode提到2,开机比对旧版自动覆盖),确保本次适配真正生效。同签名覆盖安装不掉无障碍。"
 }
