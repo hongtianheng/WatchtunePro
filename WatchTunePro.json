@@ -1,6 +1,6 @@
 {
-  "version": "v2.2",
-  "versionCode": 13,
-  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v2.2.zip",
-  "changelog": "v2.2 修复导航栏按钮用着用着消失：改用控件真实挂载状态判断（不再信布尔标志），每3秒自检自动把被系统清掉的悬浮窗挂回去；自动收起5秒放宽到8秒；导航栏APK升级到v3，开机自动覆盖安装，同签名不掉无障碍。"
+  "version": "v2.3",
+  "versionCode": 14,
+  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v2.3.zip",
+  "changelog": "v2.3 修复横竖屏切换后导航栏消失：进入横屏游戏时系统会重建悬浮窗，新版监听 onConfigurationChanged 自动重建并按新方向挂载；挂载状态改用 isAttachedToWindow 真实查询；onInterrupt 补挂；导航栏APK升级到v4，开机自动覆盖安装。"
 }
