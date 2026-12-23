@@ -1,6 +1,6 @@
 {
-  "version": "v2.4",
-  "versionCode": 15,
-  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v2.4.zip",
-  "changelog": "v2.4 修复导航栏消失后重启也无法恢复：Android 8.1 对 settings 写入的无障碍服务开机时不真正拉起进程，新版每次开机强制重踢(摘掉再挂回)逼系统启动服务，开机40秒后再补踢一次；Magisk卡片操作按钮新增导航栏救援，消失时点一下即可恢复无需重启。"
+  "version": "v2.5",
+  "versionCode": 16,
+  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v2.5.zip",
+  "changelog": "v2.5 新增隐藏管理App：勾选即对该应用隐藏Root(通过Magisk DenyList,检测不到su/Magisk挂载)，开机与每60秒自动同步，取消勾选自动移除，卸载自动清理；模块操作按钮可查看隐藏状态；其余功能不变。"
 }
