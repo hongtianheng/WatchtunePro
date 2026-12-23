@@ -1,6 +1,6 @@
 {
-  "version": "v2.5",
-  "versionCode": 16,
-  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v2.5.zip",
-  "changelog": "v2.5 新增隐藏管理App：勾选即对该应用隐藏Root(通过Magisk DenyList,检测不到su/Magisk挂载)，开机与每60秒自动同步，取消勾选自动移除，卸载自动清理；模块操作按钮可查看隐藏状态；其余功能不变。"
+  "version": "v2.6",
+  "versionCode": 17,
+  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v2.6.zip",
+  "changelog": "v2.6 三个App合并为「小涵工具箱」(虚拟导航栏+调度调整+隐藏管理三合一,仅15KB)：自动迁移旧勾选数据(白名单/隐藏列表)、自动卸载旧App、无障碍组件自动切换；守护退出时还原无障碍设置。功能不变,更省空间。"
 }
