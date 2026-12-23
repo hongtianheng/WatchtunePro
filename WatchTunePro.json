@@ -1,6 +1,6 @@
 {
-  "version": "v2.7",
-  "versionCode": 18,
-  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v2.7.zip",
-  "changelog": "v2.7 修复导航栏过一会消失(元凶是本模块息屏清理把工具箱后台杀了)：工具箱加入保护名单,清理/内存回收/高内存守护全部跳过com.xiaohan.*应用；新增无障碍每60秒周期自检,被移除自动重新启用(正常时不动作不闪烁)。手表无无障碍设置入口也完全可用,模块自动启用。"
+  "version": "v2.8",
+  "versionCode": 19,
+  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v2.8.zip",
+  "changelog": "v2.8 工具箱改进：主页面整页可上下滑动；「虚拟导航栏」按钮改为状态自检(显示已启用/未启用,不再直接跳无障碍设置页)，未启用时才提供手动开启备用入口并说明模块会用root自动启用；工具箱APK升级到v2自动覆盖安装。"
 }
