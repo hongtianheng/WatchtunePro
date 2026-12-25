@@ -1,6 +1,6 @@
 {
-  "version": "v2.9",
-  "versionCode": 20,
-  "zipUrl": "https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro-v2.9.zip",
-  "changelog": "v2.9 新增不依赖Magisk界面的在线更新：模块卡片操作按钮直接联网检查最新版，有新版自动下载并校验完整性，支持magisk --install-module的版本一键安装(重启生效)；即使Magisk界面不显示更新入口也能升级。"
+  "version": "v3.0",
+  "versionCode": 21,
+  "zipUrl": "https://a66ee30f4c14d0ac1.app.workbuddy.host/files/WatchTunePro-v3.0.zip?sharecode=U3ZDIM4U2Q",
+  "changelog": "v3.0 更新源迁移至国内直连站点(不再依赖 GitHub/jsDelivr)：Magisk 模块页更新与操作按钮在线更新检查均走国内地址，并内置多源回退。"
 }

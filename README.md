@@ -1,4 +1,4 @@
-# WatchTunePro · 手表全能优化模块（v2.9）
+# WatchTunePro · 手表全能优化模块（v3.0）
 
 面向 **高通骁龙 Wear 4100 / 4100+、1GB RAM + 8GB 存储、Android 8.0 / 8.1+、方形屏 320×360** 手表的 Magisk 模块，作者：**小涵不是小涵**。
 
@@ -6,24 +6,28 @@
 
 ## 快速开始
 
-1. 下载最新版 [`WatchTunePro-v2.9.zip`](WatchTunePro-v2.9.zip)（历史版本见本仓库 zip 列表或 [下载页](index.html)）。
+1. 下载最新版 [`WatchTunePro-v3.0.zip`](WatchTunePro-v3.0.zip)（历史版本见本仓库 zip 列表或 [下载页](index.html)）。
 2. 传到手表 → Magisk → 模块 → 从本地安装 → 重启。
 3. 若还装着早期分体「省电模块」「性能模块」，请先在 Magisk 中移除（已停更下架，不要同时启用）。
 4. 重启后自动安装「小涵工具箱」并启用底部虚拟导航栏，**手表没有无障碍设置入口也不影响**，全程由 root 自动完成。
 
-## 在线更新（不用来回传文件到手表）
+## 在线更新（国内直连，不再依赖 GitHub）
+
+从 **v3.0** 起，手表端更新链路已迁出 GitHub / jsDelivr，改走国内可直连站点：
+
+- 国内下载页：https://a66ee30f4c14d0ac1.app.workbuddy.host/?sharecode=U3ZDIM4U2Q
+- 国内更新清单：https://a66ee30f4c14d0ac1.app.workbuddy.host/WatchTunePro.json?sharecode=U3ZDIM4U2Q
+- 最新版直链：https://a66ee30f4c14d0ac1.app.workbuddy.host/files/WatchTunePro-latest.zip?sharecode=U3ZDIM4U2Q
 
 **通道一 · Magisk 模块页更新**
 
-模块 `module.prop` 内置 `updateJson`，指向本仓库 `WatchTunePro.json`。Magisk → 模块 → 卡片出现「更新」按钮时直接点击安装（每 24 小时或下拉模块页刷新检查一次）。
+模块 `module.prop` 内置 `updateJson`（v3.0 起指向国内站），Magisk → 模块 → 卡片出现「更新」按钮时点击安装（每 24 小时或下拉刷新检查一次）。
 
-**通道二 · v2.9 内置在线更新（不依赖 Magisk 更新界面）**
+**通道二 · 操作按钮「在线更新检查」**
 
-针对新版 Magisk 模块页不显示在线更新入口：点击模块卡片「操作」→「在线更新检查」，联网读取更新源、比对本地与远端 `versionCode`；有新版自动下载、校验 zip 完整性后尝试 `magisk --install-module` 安装，重启生效（不支持该命令的版本会提示用「从本地安装」选择已下载文件）。下载走 curl → wget → busybox wget 三级回退。
+点击模块卡片「操作」→「在线更新检查」：依次尝试国内主源 → gh-proxy 加速 → jsDelivr，比对 `versionCode`，有新版自动下载、校验 zip 完整性后尝试 `magisk --install-module` 安装，重启生效。下载走 curl → wget → busybox wget 三级回退。
 
-- 更新清单：`WatchTunePro.json`
-- CDN：`https://cdn.jsdelivr.net/gh/hongtianheng/WatchTunePro@main/WatchTunePro.json`
-- 手动下载 / 历史版本：[`index.html`](index.html)、[云盘下载站](https://workbuddy.link/p/l1Fu38iHELk4blULwDtliX)
+> **v2.9 及更早版本**的 `updateJson` 仍指向 GitHub，手表连不上 GitHub 时收不到 v3.0 推送，请从国内站下载 v3.0 手动刷入一次；之后更新全走国内直连。本仓库（`WatchTunePro.json`、zip、`index.html`）继续作为**备份源**同步。
 
 ## 功能一览
 
@@ -49,6 +53,7 @@
 
 | 版本 | 主要变更 |
 | --- | --- |
+| **v3.0** | 更新源迁至国内直连站点，操作按钮在线更新内置多源回退；云盘页修复下载链接 |
 | **v2.9** | 新增不依赖 Magisk 界面的在线更新（操作按钮直接检查、下载、校验并安装） |
 | **v2.8** | 工具箱整页可滚动；「虚拟导航栏」改状态自检，不再强跳无障碍设置页；APK versionCode 2 |
 | **v2.7** | 修复导航栏过一会消失（模块自己清理杀了工具箱进程）：保护 `com.xiaohan.*`；每 60 秒无障碍自检保活 |
